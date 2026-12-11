@@ -1,0 +1,17 @@
+.min-vh-75 {
+  min-height: 75vh;
+}
+
+.brand-icon {
+  width: 64px;
+  height: 64px;
+}
+
+.table > :not(caption) > * > * {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.progress {
+  height: 8px;
+}
